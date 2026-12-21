@@ -4,18 +4,18 @@ export const personal = {
   lastName: "Vipparthi",
   role: "Data Scientist & AI Engineer",
   tagline: "Think in data. Ship systems that explain themselves.",
-  location: "Harrison, NJ",
+  location: "East Newark, NJ",
   email: "prabhathvipparthi7@gmail.com",
   phone: "973-418-9427",
   linkedin: "https://www.linkedin.com/in/prabhath-vipparthi-90544b225",
   linkedinLabel: "in/prabhath-vipparthi",
   github: "https://github.com/prabhathv07",
   githubLabel: "@prabhathv07",
-  status: "Available immediately · Onsite · Hybrid · Remote · Anywhere in the US",
+  status: "Onsite · Hybrid · Remote · Anywhere in the US",
 };
 
 export const heroBio =
-  "Data Scientist and AI Engineer with 4 years of experience at Scale AI and HCL Tech. MS Data Science, NJIT (GPA 3.7, May 2026). I work end-to-end — production ML pipelines, NLP systems, RAG over pgvector, distributed data engineering over millions of rows, and models with clear SHAP explanations. I care about the math, the tests, and shipping work that holds up.";
+  "Data Scientist and AI Engineer with 4 years of experience at Scale AI and HCLTech. MS Data Science, NJIT (GPA 3.7, May 2026). I work end-to-end — production ML pipelines, NLP systems, RAG over pgvector, distributed data engineering over millions of rows, and models with clear SHAP explanations. I care about the math, the tests, and shipping work that holds up.";
 
 export const heroNote =
   "Actively seeking full-time Data Scientist, AI Engineer, and ML Engineer roles. Onsite, hybrid, or remote — anywhere in the US.";
@@ -27,7 +27,7 @@ export const stats = [
     note: "NYC TLC trip data · medallion architecture",
   },
   {
-    value: "700+",
+    value: "580+",
     label: "Automated tests",
     note: "Unit, integration, and end-to-end coverage",
   },
@@ -44,7 +44,7 @@ export const stats = [
 ];
 
 export const summary =
-  "I'm Prabhath Vinay Vipparthi, a Data Scientist and AI Engineer with 4 years of experience across Scale AI and HCL Tech. MS Data Science from NJIT (GPA 3.7, May 2026). I work across the full data stack — building production ML pipelines, NLP systems, and RAG-powered platforms at Scale AI; enterprise churn modeling and forecasting at HCL Tech; and personal projects spanning 5.97M-row medallion pipelines, statistical experiments on real e-commerce data, and distributed Hadoop analytics. I care about doing things properly — the math, the tests, and models that don't just score well but tell you why they made the call.";
+  "I'm Prabhath Vinay Vipparthi, a Data Scientist and AI Engineer with 4 years of experience across Scale AI and HCLTech. MS Data Science from NJIT (GPA 3.7, May 2026). I work across the full data stack — building production ML pipelines, NLP systems, and RAG-powered platforms at Scale AI; enterprise churn modeling and forecasting at HCLTech; and personal projects spanning 5.97M-row medallion pipelines, statistical experiments on real e-commerce data, and distributed Hadoop analytics. I care about doing things properly — the math, the tests, and models that don't just score well but tell you why they made the call.";
 
 export type Experience = {
   title: string;
@@ -62,7 +62,7 @@ export const experiences: Experience[] = [
     period: "Jan 2026 – Present",
     location: "United States",
     bullets: [
-      "Built Python, SQL, and PySpark pipelines processing 10K+ records, cutting manual validation effort by 30%.",
+      "Built Python, SQL, and PySpark pipelines processing 150K+ records, cutting manual validation effort by 30%.",
       "Prepared training and evaluation datasets and engineered statistical and ML features (Pandas, NumPy, Scikit-learn) for automated anomaly and data-quality detection.",
       "Built classification models (Scikit-learn, PyTorch) with cross-validation, precision/recall analysis, and threshold tuning to improve minority-class detection.",
       "Integrated Hugging Face transformers and embeddings for text classification and semantic evaluation, reducing manual review activity by 25%.",
@@ -74,7 +74,7 @@ export const experiences: Experience[] = [
   },
   {
     title: "Data Scientist",
-    company: "HCL Tech",
+    company: "HCLTech",
     period: "Jun 2021 – Jul 2024",
     location: "India",
     bullets: [
@@ -83,7 +83,7 @@ export const experiences: Experience[] = [
       "Engineered 30+ customer-level features (purchase frequency, recency, transaction value, engagement) for predictive modeling.",
       "Built and compared Logistic Regression, Random Forest, and Gradient Boosting classifiers with cross-validation and ROC-AUC, improving high-risk customer recall by 18%.",
       "Developed demand forecasting models reducing forecast error by ~15%, supporting operational planning.",
-      "Processed 5K+ transaction records with PySpark and Databricks, cutting recurring batch runtime by 35%.",
+      "Processed 250K+ transaction records with PySpark and Databricks, cutting recurring batch runtime by 35%.",
       "Automated data and model workflows using Airflow, AWS, and MLflow; delivered Tableau dashboards covering churn segments, forecasts, and KPIs.",
     ],
   },

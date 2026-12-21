@@ -119,7 +119,7 @@ export default function Hero() {
           transition={{ duration: 0.5, ease, delay: 1.1 }}
           className="text-lg font-medium text-[color:var(--fg-dim)] mb-8"
         >
-          Prabhath Vipparthi
+          Prabhath Vinay Vipparthi
         </motion.p>
 
         {/* Bio + CTAs */}
@@ -135,8 +135,8 @@ export default function Hero() {
               embedding retrieval and classification pipelines at{" "}
               <span className="text-[color:var(--fg)] font-medium">Scale AI</span>, and
               churn and demand-forecasting models at{" "}
-              <span className="text-[color:var(--fg)] font-medium">HCL Tech</span> before that.
-              Wrapping up my MS in Data Science at NJIT this May.
+              <span className="text-[color:var(--fg)] font-medium">HCLTech</span> before that.
+              I completed my MS in Data Science at NJIT in May 2026.
             </p>
           </div>
 

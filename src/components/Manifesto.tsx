@@ -56,7 +56,7 @@ export default function Manifesto() {
               </h2>
               <div className="space-y-4 text-base text-[color:var(--fg-dim)] leading-[1.7]">
                 <p>
-                  My path into ML started at HCL Tech, sitting between business
+                  My path into ML started at HCLTech, sitting between business
                   stakeholders and the modelling team &mdash; turning &ldquo;we&rsquo;re
                   losing customers&rdquo; into 30+ features, a Random Forest with
                   cross-validated ROC-AUC, and a Tableau dashboard the ops team could
@@ -68,7 +68,7 @@ export default function Manifesto() {
                   <strong className="text-[color:var(--fg)] font-medium">Scale AI</strong>{" "}
                   I&rsquo;m closer to the model itself &mdash; classification models with
                   threshold tuning for minority-class recall, embedding retrieval over
-                  Hugging Face transformers, and PySpark pipelines that got 28% faster
+                  Hugging Face transformers, and PySpark pipelines that got 28% lower processing time
                   once I stopped shuffling data unnecessarily. The tools change but the
                   loop is the same: measure, ship, watch, fix.
                 </p>
@@ -80,11 +80,11 @@ export default function Manifesto() {
                   All on GitHub, all with the tests.
                 </p>
                 <p>
-                  I&rsquo;m finishing my{" "}
+                  I completed my{" "}
                   <strong className="text-[color:var(--fg)] font-medium">
                     MS in Data Science at NJIT
                   </strong>{" "}
-                  this May (GPA 3.7) and looking for the next full-time role &mdash;
+                  in May 2026 (GPA 3.7) and am looking for the next full-time role &mdash;
                   data scientist, AI engineer, ML engineer, whichever title the team uses
                   for &ldquo;this person owns the ML system end-to-end.&rdquo;
                 </p>

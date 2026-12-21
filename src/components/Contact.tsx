@@ -65,10 +65,6 @@ export default function Contact() {
 
               <div className="space-y-2.5 mb-8">
                 <div className="flex items-center gap-2.5 text-sm text-[color:var(--fg-dim)]">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0" />
-                  Available immediately
-                </div>
-                <div className="flex items-center gap-2.5 text-sm text-[color:var(--fg-dim)]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[color:var(--border-strong)] flex-shrink-0" />
                   Open to relocate anywhere in the US
                 </div>

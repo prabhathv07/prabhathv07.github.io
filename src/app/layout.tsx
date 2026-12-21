@@ -27,18 +27,18 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Prabhath Vipparthi — Data Scientist · AI Engineer",
+  title: "Prabhath Vinay Vipparthi — AI/ML Engineer · Data Scientist",
   description:
-    "MS Data Science, NJIT (GPA 3.7, May 2026). 4 years building production ML systems, NLP pipelines, and RAG platforms at Scale AI and HCL Tech.",
+    "MS Data Science, NJIT (GPA 3.7, May 2026). 4 years building production ML systems, NLP pipelines, and RAG platforms at Scale AI and HCLTech.",
   keywords: [
     "Data Scientist", "AI Engineer", "ML Engineer", "Machine Learning",
-    "NLP", "RAG", "MLOps", "PySpark", "Prabhath Vipparthi", "NJIT",
-    "Scale AI", "HCL Tech",
+    "NLP", "RAG", "MLOps", "PySpark", "Prabhath Vinay Vipparthi", "NJIT",
+    "Scale AI", "HCLTech",
   ],
   authors: [{ name: "Prabhath Vinay Vipparthi" }],
   openGraph: {
-    title: "Prabhath Vipparthi — Data Scientist · AI Engineer",
-    description: "Production ML systems · RAG · 5.97M-row data pipelines · Scale AI · HCL Tech.",
+    title: "Prabhath Vinay Vipparthi — AI/ML Engineer · Data Scientist",
+    description: "Production ML systems · RAG · 5.97M-row data pipelines · Scale AI · HCLTech.",
     type: "website",
   },
 };
