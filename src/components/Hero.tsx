@@ -70,7 +70,7 @@ export default function Hero() {
       {/* ── Main content ──────────────────────────────────────── */}
       <div className="relative z-10 flex-1 flex flex-col justify-center max-w-6xl mx-auto px-6 md:px-10 py-16 md:py-24 w-full">
 
-        {/* Role badge */}
+        {/* Available badge */}
         <motion.div
           initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}

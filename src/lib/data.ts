@@ -22,7 +22,7 @@ export const heroNote =
 
 export const stats = [
   {
-    value: "6M+",
+    value: "5.97M",
     label: "Records processed",
     note: "NYC TLC trip data · medallion architecture",
   },
@@ -562,5 +562,17 @@ export const certifications: Certification[] = [
     issuer: "Coursera",
     date: "Nov 2022",
     verify: "https://coursera.org/verify/professional-cert/JT4HRNA839CC",
+  },
+  {
+    title: "AWS Cloud Virtual Internship",
+    issuer: "AWS Academy · EduSkills · AICTE",
+    date: "Oct — Dec 2021",
+  },
+  {
+    title: "Salesforce Administrator Virtual Internship",
+    issuer: "SmartInternz · AICTE",
+    date: "Aug — Oct 2022",
+    verify:
+      "https://smartinternz.com/internships/salesforce_certificates/9d201c59e6aa7ee34e3f1e6e95669d02",
   },
 ];
