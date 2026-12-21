@@ -118,15 +118,15 @@ export const projects: Project[] = [
     category: "NLP / AI Systems",
     tag: "Featured · Production",
     description:
-      "Production AI-assisted classification system automating NJIT's institutional taxonomy across 3 dimensions, validated on 20 real-world held-out submissions with 100% accuracy. Built a 4-layer text extraction pipeline — 130+ lexicon phrase patterns, 44 regex rules, spaCy Bloom's taxonomy matcher, and an LLM stub — handling OBv3 JSON, guided forms, and free-text inputs. Implemented a deterministic 3-stage rule engine (19 rules) with immutable audit logs, plain-English decision explanations, and human-in-the-loop override workflows.",
+      "Production AI-assisted classification system automating NJIT's institutional taxonomy across 3 dimensions with confidence-scored classification and human review, validated on 20 real-world held-out submissions. Built a 4-layer text extraction pipeline — 130+ lexicon phrase patterns, 44 regex rules, spaCy Bloom's taxonomy matcher, and an LLM stub — handling OBv3 JSON, guided forms, and free-text inputs. Implemented a deterministic 3-stage rule engine (19 rules) with immutable audit logs, plain-English decision explanations, and human-in-the-loop override workflows.",
     stack: ["FastAPI", "spaCy", "React / Vite", "SQLite", "Python", "GitHub Actions"],
     metrics: [
-      { label: "Accuracy", value: "100%" },
+      { label: "Review", value: "Human-in-loop" },
       { label: "Tests", value: "351 passing" },
       { label: "Pipeline layers", value: "4" },
       { label: "Rules", value: "19" },
     ],
-    footer: "351-test suite · 100% accuracy on held-out set",
+    footer: "351-test suite · confidence-scored, human-reviewed",
     github: "https://github.com/prabhathv07/AI_Digital_Badge_Classification",
     featured: true,
     caseStudy: {
@@ -146,7 +146,7 @@ export const projects: Project[] = [
         "351-test suite covering unit, integration, and end-to-end paths — every rule change re-validates against a held-out set",
       ],
       results: [
-        "100% accuracy on 20 real-world held-out submissions across all three dimensions",
+        "Confidence-scored classification across all three dimensions, validated on 20 real-world held-out submissions with human review",
         "Every classification comes with a decision trace a non-technical reviewer can read",
         "Human override workflow captured so future model iterations learn from corrections",
       ],
