@@ -82,7 +82,7 @@ export default function Hero() {
             <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75 animate-ping" />
             <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500" />
           </span>
-          Available for full-time · Anywhere in the US
+          AI/ML Engineer · Data Scientist · Anywhere in the US
         </motion.div>
 
         {/* Cinematic headline */}

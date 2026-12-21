@@ -2,7 +2,7 @@ export const personal = {
   name: "Prabhath Vinay Vipparthi",
   firstName: "Prabhath",
   lastName: "Vipparthi",
-  role: "Data Scientist & AI Engineer",
+  role: "AI/ML Engineer & Data Scientist",
   tagline: "Think in data. Ship systems that explain themselves.",
   location: "East Newark, NJ",
   email: "prabhathvipparthi7@gmail.com",
@@ -15,10 +15,10 @@ export const personal = {
 };
 
 export const heroBio =
-  "Data Scientist and AI Engineer with 4 years of experience at Scale AI and HCLTech. MS Data Science, NJIT (GPA 3.7, May 2026). I work end-to-end — production ML pipelines, NLP systems, RAG over pgvector, distributed data engineering over millions of rows, and models with clear SHAP explanations. I care about the math, the tests, and shipping work that holds up.";
+  "AI/ML Engineer and Data Scientist with 4 years of experience at Scale AI and HCLTech. MS Data Science, NJIT (GPA 3.7, May 2026). I work end-to-end — production ML pipelines, NLP systems, RAG over pgvector, distributed data engineering over millions of rows, and models with clear SHAP explanations. I care about the math, the tests, and shipping work that holds up.";
 
 export const heroNote =
-  "Actively seeking full-time Data Scientist, AI Engineer, and ML Engineer roles. Onsite, hybrid, or remote — anywhere in the US.";
+  "Actively seeking full-time AI/ML Engineer, Data Scientist, Data Engineer, and ML Engineer roles. Onsite, hybrid, or remote — anywhere in the US.";
 
 export const stats = [
   {
@@ -44,7 +44,7 @@ export const stats = [
 ];
 
 export const summary =
-  "I'm Prabhath Vinay Vipparthi, a Data Scientist and AI Engineer with 4 years of experience across Scale AI and HCLTech. MS Data Science from NJIT (GPA 3.7, May 2026). I work across the full data stack — building production ML pipelines, NLP systems, and RAG-powered platforms at Scale AI; enterprise churn modeling and forecasting at HCLTech; and personal projects spanning 5.97M-row medallion pipelines, statistical experiments on real e-commerce data, and distributed Hadoop analytics. I care about doing things properly — the math, the tests, and models that don't just score well but tell you why they made the call.";
+  "I'm Prabhath Vinay Vipparthi, an AI/ML Engineer and Data Scientist with 4 years of experience across Scale AI and HCLTech. MS Data Science from NJIT (GPA 3.7, May 2026). I work across the full data stack — building production ML pipelines, NLP systems, and RAG-powered platforms at Scale AI; enterprise churn modeling and forecasting at HCLTech; and personal projects spanning 5.97M-row medallion pipelines, statistical experiments on real e-commerce data, and distributed Hadoop analytics. I care about doing things properly — the math, the tests, and models that don't just score well but tell you why they made the call.";
 
 export type Experience = {
   title: string;
@@ -376,7 +376,7 @@ export type SkillGroup = {
 export const skills: SkillGroup[] = [
   {
     category: "Languages",
-    items: ["Python", "SQL", "Java", "TypeScript", "R"],
+    items: ["Python", "SQL", "Java", "TypeScript", "PySpark", "Pandas", "NumPy", "SciPy"],
   },
   {
     category: "ML, DL & NLP",
@@ -398,6 +398,10 @@ export const skills: SkillGroup[] = [
       "SHAP",
       "SMOTE",
       "A/B Testing",
+      "Statistical Modeling",
+      "EDA",
+      "Embeddings",
+      "Vector Search",
     ],
   },
   {
@@ -430,6 +434,9 @@ export const skills: SkillGroup[] = [
       "DuckDB",
       "Hadoop",
       "Tree-sitter",
+      "Medallion Architecture",
+      "ETL / ELT",
+      "Data Quality Validation",
     ],
   },
   {
@@ -450,6 +457,8 @@ export const skills: SkillGroup[] = [
       "CI/CD",
       "GitHub Actions",
       "Render",
+      "Git",
+      "Automated Testing",
     ],
   },
   {
