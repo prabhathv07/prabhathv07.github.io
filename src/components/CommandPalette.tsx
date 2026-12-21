@@ -9,7 +9,7 @@ const commands = [
   { id: "work",     label: "Projects",    sub: "View my projects",           href: "#work",           icon: "◈" },
   { id: "about",    label: "About",       sub: "Who I am and what I do",     href: "#about",          icon: "◉" },
   { id: "skills",   label: "Stack",       sub: "Technologies and tools",     href: "#skills",         icon: "◎" },
-  { id: "journey",  label: "Experience",  sub: "Scale AI · HCL Tech · NJIT", href: "#experience",     icon: "◌" },
+  { id: "journey",  label: "Experience",  sub: "Scale AI · HCLTech · NJIT", href: "#experience",     icon: "◌" },
   { id: "contact",  label: "Contact",     sub: "Let's talk",                 href: "#contact",        icon: "◍" },
   { id: "github",   label: "GitHub",      sub: personal.githubLabel,         href: personal.github,   icon: "⌥",  external: true },
   { id: "linkedin", label: "LinkedIn",    sub: personal.linkedinLabel,       href: personal.linkedin, icon: "⌘",  external: true },

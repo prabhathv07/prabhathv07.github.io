@@ -70,7 +70,7 @@ export default function Hero() {
       {/* ── Main content ──────────────────────────────────────── */}
       <div className="relative z-10 flex-1 flex flex-col justify-center max-w-6xl mx-auto px-6 md:px-10 py-16 md:py-24 w-full">
 
-        {/* Available badge */}
+        {/* Role badge */}
         <motion.div
           initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
@@ -82,7 +82,7 @@ export default function Hero() {
             <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75 animate-ping" />
             <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500" />
           </span>
-          AI/ML Engineer · Data Scientist · Anywhere in the US
+          AI/ML Engineer · Data Scientist · East Newark, NJ · Anywhere in the US
         </motion.div>
 
         {/* Cinematic headline */}

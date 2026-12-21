@@ -60,13 +60,13 @@ export default function Contact() {
                 <strong className="text-[color:var(--fg)] font-medium">AI Engineer</strong>,{" "}
                 <strong className="text-[color:var(--fg)] font-medium">ML Engineer</strong>, or{" "}
                 <strong className="text-[color:var(--fg)] font-medium">Data Engineer</strong>.
-                Onsite, hybrid, or remote — anywhere in the US.
+                Based in East Newark, NJ. Onsite, hybrid, or remote — anywhere in the US.
               </p>
 
               <div className="space-y-2.5 mb-8">
                 <div className="flex items-center gap-2.5 text-sm text-[color:var(--fg-dim)]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[color:var(--border-strong)] flex-shrink-0" />
-                  Open to relocate anywhere in the US
+                  East Newark, NJ · Open to relocate anywhere in the US
                 </div>
               </div>
 

@@ -3,7 +3,6 @@
 Personal portfolio built with Next.js 16, TypeScript, Tailwind v4, Framer Motion, React Three Fiber, and Lenis smooth scrolling. Deployed to GitHub Pages via GitHub Actions.
 
 - **Live:** https://prabhathv07.github.io
-- **Resume:** [/resume.pdf](https://prabhathv07.github.io/resume.pdf)
 
 ## Stack
 

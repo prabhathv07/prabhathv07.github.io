@@ -11,18 +11,18 @@ export const personal = {
   linkedinLabel: "in/prabhath-vipparthi",
   github: "https://github.com/prabhathv07",
   githubLabel: "@prabhathv07",
-  status: "Onsite · Hybrid · Remote · Anywhere in the US",
+  status: "East Newark, NJ · Onsite · Hybrid · Remote · Anywhere in the US",
 };
 
 export const heroBio =
   "AI/ML Engineer and Data Scientist with 4 years of experience at Scale AI and HCLTech. MS Data Science, NJIT (GPA 3.7, May 2026). I work end-to-end — production ML pipelines, NLP systems, RAG over pgvector, distributed data engineering over millions of rows, and models with clear SHAP explanations. I care about the math, the tests, and shipping work that holds up.";
 
 export const heroNote =
-  "Actively seeking full-time AI/ML Engineer, Data Scientist, Data Engineer, and ML Engineer roles. Onsite, hybrid, or remote — anywhere in the US.";
+  "Actively seeking full-time AI/ML Engineer, Data Scientist, Data Engineer, and ML Engineer roles. Based in East Newark, NJ. Onsite, hybrid, or remote — anywhere in the US.";
 
 export const stats = [
   {
-    value: "5.97M",
+    value: "6M+",
     label: "Records processed",
     note: "NYC TLC trip data · medallion architecture",
   },
@@ -562,17 +562,5 @@ export const certifications: Certification[] = [
     issuer: "Coursera",
     date: "Nov 2022",
     verify: "https://coursera.org/verify/professional-cert/JT4HRNA839CC",
-  },
-  {
-    title: "AWS Cloud Virtual Internship",
-    issuer: "AWS Academy · EduSkills · AICTE",
-    date: "Oct — Dec 2021",
-  },
-  {
-    title: "Salesforce Administrator Virtual Internship",
-    issuer: "SmartInternz · AICTE",
-    date: "Aug — Oct 2022",
-    verify:
-      "https://smartinternz.com/internships/salesforce_certificates/9d201c59e6aa7ee34e3f1e6e95669d02",
   },
 ];
