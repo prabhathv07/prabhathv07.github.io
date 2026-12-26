@@ -44,7 +44,7 @@ export default function Experience() {
               </h2>
             </div>
             <div className="text-[10px] font-mono uppercase tracking-[0.2em] text-[color:var(--muted)]">
-              4y total · Scale AI · HCLTech
+              About 4y · Scale AI · HCLTech
             </div>
           </div>
         </BlurFade>

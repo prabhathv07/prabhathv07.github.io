@@ -131,7 +131,7 @@ export default function Hero() {
         >
           <div className="max-w-xl space-y-3">
             <p className="text-base text-[color:var(--fg-dim)] leading-[1.65]">
-              I&rsquo;ve spent the last four years shipping ML in production &mdash;
+              I have about four years of ML experience across HCLTech and Scale AI &mdash;
               embedding retrieval and classification pipelines at{" "}
               <span className="text-[color:var(--fg)] font-medium">Scale AI</span>, and
               churn and demand-forecasting models at{" "}

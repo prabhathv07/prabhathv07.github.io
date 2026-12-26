@@ -27,7 +27,7 @@ export const stats = [
     note: "NYC TLC trip data · medallion architecture",
   },
   {
-    value: "580+",
+    value: "616",
     label: "Automated tests",
     note: "Unit, integration, and end-to-end coverage",
   },
@@ -114,19 +114,19 @@ export type Project = {
 export const projects: Project[] = [
   {
     number: "01",
-    title: "AI Digital Badge Classification — NJIT LDI Capstone",
+    title: "AI Digital Badge Classification — NJIT Graduate Capstone",
     category: "NLP / AI Systems",
-    tag: "Featured · Production",
+    tag: "Featured · NJIT Graduate Capstone",
     description:
-      "Production AI-assisted classification system automating NJIT's institutional taxonomy across 3 dimensions with confidence-scored classification and human review, validated on 20 real-world held-out submissions. Built a 4-layer text extraction pipeline — 130+ lexicon phrase patterns, 44 regex rules, spaCy Bloom's taxonomy matcher, and an LLM stub — handling OBv3 JSON, guided forms, and free-text inputs. Implemented a deterministic 3-stage rule engine (19 rules) with immutable audit logs, plain-English decision explanations, and human-in-the-loop override workflows.",
+      "NJIT graduate capstone prototype/showcase: an AI-assisted classification system automating NJIT's institutional taxonomy across 3 dimensions with confidence-scored classification and human review, validated on a 20-badge human-labeled evaluation set. Built a 4-layer text extraction pipeline — 130+ lexicon phrase patterns, 44 regex rules, spaCy Bloom's taxonomy matcher, and an LLM stub — handling OBv3 JSON, guided forms, and free-text inputs. Implemented a deterministic 3-stage rule engine (19 rules) with immutable audit logs, plain-English decision explanations, and human-in-the-loop override workflows.",
     stack: ["FastAPI", "spaCy", "React / Vite", "SQLite", "Python", "GitHub Actions"],
     metrics: [
       { label: "Review", value: "Human-in-loop" },
-      { label: "Tests", value: "351 passing" },
+      { label: "Capstone team tests", value: "351" },
       { label: "Pipeline layers", value: "4" },
       { label: "Rules", value: "19" },
     ],
-    footer: "351-test suite · confidence-scored, human-reviewed",
+    footer: "351-test capstone team suite · confidence-scored, human-reviewed",
     github: "https://github.com/prabhathv07/AI_Digital_Badge_Classification",
     featured: true,
     caseStudy: {
@@ -137,16 +137,16 @@ export const projects: Project[] = [
         "4-layer text extraction: 130+ lexicon phrase patterns → 44 regex rules → spaCy Bloom's taxonomy matcher → LLM stub",
         "3-stage deterministic rule engine (19 rules total) maps extracted signals to taxonomy dimensions",
         "Every decision written to an immutable audit log with plain-English rationale",
-        "React/Vite reviewer UI for human-in-the-loop overrides; SQLite persistence; GitHub Actions CI",
+        "React/Vite reviewer UI for human-in-the-loop overrides; SQLite persistence. The public showcase repo CI only checks the sanitized excerpts; it does not run the capstone team test suite",
       ],
       solution: [
         "Chose deterministic rules over end-to-end LLM for the classification core so every prediction is inspectable and reproducible",
         "Kept the LLM stub as a fallback for edge cases the rules don't cover — never as the primary path",
         "Built the audit log first, before the models, because that's what the compliance team needed to sign off",
-        "351-test suite covering unit, integration, and end-to-end paths — every rule change re-validates against a held-out set",
+        "351-test capstone team suite covering unit, integration, and end-to-end paths in the full capstone codebase, which is not included in the public showcase repo",
       ],
       results: [
-        "Confidence-scored classification across all three dimensions, validated on 20 real-world held-out submissions with human review",
+        "Confidence-scored classification across all three dimensions, validated on a 20-badge human-labeled evaluation set with human review",
         "Every classification comes with a decision trace a non-technical reviewer can read",
         "Human override workflow captured so future model iterations learn from corrections",
       ],
@@ -169,7 +169,7 @@ export const projects: Project[] = [
     ],
     metrics: [
       { label: "Symbols", value: "~130 / day" },
-      { label: "Tests", value: "68 passing" },
+      { label: "Tests", value: "104 passing" },
       { label: "LLM", value: "Gemini 2.5" },
       { label: "Vector store", value: "pgvector" },
     ],
@@ -195,7 +195,7 @@ export const projects: Project[] = [
       ],
       results: [
         "Running every weekday since launch, ~130 symbols per run, live on Render",
-        "68 automated tests covering the ingest → commentary → email pipeline",
+        "104 automated tests covering the ingest → commentary → email pipeline",
         "RAG layer answers plain-English questions over the full briefing history",
       ],
     },
