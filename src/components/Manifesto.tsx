@@ -75,7 +75,7 @@ export default function Manifesto() {
                 <p>
                   Outside work, I ship things end-to-end. A pre-market briefing platform
                   running every weekday on ~130 symbols. A 5.97M-row NYC taxi pipeline
-                  with 23 data-quality tests. A StarCoder2 self-alignment pipeline that
+                  with 30 dbt data tests and a Snowflake build passing 39 checks twice. A StarCoder2 self-alignment pipeline that
                   distilled 30k TypeScript files into 448 instruction-response pairs.
                   All on GitHub, all with the tests.
                 </p>

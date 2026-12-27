@@ -27,7 +27,7 @@ export const stats = [
     note: "NYC TLC trip data · medallion architecture",
   },
   {
-    value: "616",
+    value: "623",
     label: "Automated tests",
     note: "Unit, integration, and end-to-end coverage",
   },
