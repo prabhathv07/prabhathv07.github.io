@@ -483,4 +483,72 @@ export type Certification = {
   description?: string;
 };
 
-export const certifications: Certification[] = [];
+export const certifications: Certification[] = [
+  {
+    title: "AI Fluency for Builders",
+    issuer: "Anthropic Education",
+    date: "Jul 2026",
+    verify: "https://verify.skilljar.com/c/v4retfah555v",
+    description:
+      "Covers how to design and build production-ready systems using Claude — prompt engineering, tool use, multi-step pipelines, and responsible deployment patterns.",
+    featured: true,
+  },
+  {
+    title: "Introduction to Agent Skills",
+    issuer: "Anthropic Education",
+    date: "Jul 2026",
+    verify: "https://verify.skilljar.com/c/w7htfdpog5w3",
+    description:
+      "Hands-on course covering agentic AI design patterns, tool-calling, memory management, and orchestrating multi-step Claude agent workflows.",
+    featured: true,
+  },
+  {
+    title: "AI Fluency: Framework & Foundations",
+    issuer: "Anthropic Education",
+    date: "Jul 2026",
+    verify: "https://verify.skilljar.com/c/dkrh6ss5mx5b",
+    description:
+      "Core conceptual framework for understanding large language models, their capabilities and limitations, safety considerations, and effective evaluation strategies.",
+  },
+  {
+    title: "Claude Code in Action",
+    issuer: "Anthropic Education",
+    date: "2026",
+    description:
+      "Practical course on using Claude Code for agentic software development — AI-assisted coding, project automation, and real-world engineering workflows.",
+  },
+  {
+    title: "Claude Platform 101",
+    issuer: "Anthropic Education",
+    date: "2026",
+    description:
+      "Foundation course on the Claude API, platform capabilities, and building AI-powered applications on Anthropic's developer platform.",
+  },
+  {
+    title: "Supervised Machine Learning: Regression and Classification",
+    issuer: "DeepLearning.AI · Stanford · Andrew Ng",
+    date: "Feb 2025 · Coursera",
+    verify: "https://coursera.org/verify/66B4T6HFYKDC",
+    description:
+      "Covers linear and logistic regression, gradient descent, regularization, and neural network fundamentals — the core curriculum from the original Coursera Machine Learning course.",
+    featured: true,
+  },
+  {
+    title: "Google Cloud Network Engineer Professional",
+    issuer: "Coursera",
+    date: "Nov 2022",
+    verify: "https://coursera.org/verify/professional-cert/JT4HRNA839CC",
+  },
+  {
+    title: "AWS Cloud Virtual Internship",
+    issuer: "AWS Academy · EduSkills · AICTE",
+    date: "Oct — Dec 2021",
+  },
+  {
+    title: "Salesforce Administrator Virtual Internship",
+    issuer: "SmartInternz · AICTE",
+    date: "Aug — Oct 2022",
+    verify:
+      "https://smartinternz.com/internships/salesforce_certificates/9d201c59e6aa7ee34e3f1e6e95669d02",
+  },
+];

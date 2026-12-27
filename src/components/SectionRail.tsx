@@ -8,6 +8,7 @@ const sections = [
   { id: "work", label: "Work" },
   { id: "experience", label: "Experience" },
   { id: "skills", label: "Skills" },
+  { id: "certifications", label: "Certs" },
   { id: "contact", label: "Contact" },
 ];
 
