@@ -24,7 +24,7 @@ const principles = [
     number: "03",
     title: "Test the pipeline, not just the notebook.",
     body:
-      "ML fails silently. Wrong join, drifted feature, stale schema — the model still returns a number. 654 automated tests and data checks across selected projects help catch problems earlier and make changes safer to review.",
+      "ML fails silently. Wrong join, drifted feature, stale schema — the model still returns a number. 665 automated tests and data checks across selected projects help catch problems earlier and make changes safer to review.",
     tag: "Rigor",
   },
 ];

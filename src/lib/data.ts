@@ -27,9 +27,9 @@ export const stats = [
     note: "NYC TLC trip data · medallion architecture",
   },
   {
-    value: "654",
+    value: "665",
     label: "Tests & data checks",
-    note: "Badge 351 · FinSight 135 · user management 138 · taxi 30",
+    note: "Badge 351 · FinSight 146 · user management 138 · taxi 30",
   },
   {
     value: "~130",
@@ -117,22 +117,24 @@ export const projects: Project[] = [
     category: "AI / RAG",
     tag: "Featured · Live Project",
     description:
-      "Live pre-market briefing project that runs every weekday morning. It processes about 130 symbols, computes RSI and moving-average indicators, generates commentary with Gemini 2.5 Flash, stores briefings in Postgres with pgvector, and emails confirmed subscribers via Resend. A retrieval-augmented Q&A layer answers questions over briefing history with inline date citations. Retrieval quality was evaluated on an offline fixture, and read-only MCP tools expose briefing and symbol data for inspection.",
+      "Live pre-market briefing project that runs every weekday morning. It processes about 130 symbols, computes RSI and moving-average indicators, generates commentary with Gemini 2.5 Flash, stores briefings in Postgres with pgvector, and emails confirmed subscribers via Resend. A retrieval-augmented Q&A layer answers questions over briefing history with inline date citations. Retrieval quality was evaluated on an offline fixture, read-only MCP tools expose briefing and symbol data for inspection, a LangChain integration adds a custom retriever, structured tools, and a structured answer chain, and Kubernetes Kustomize manifests are validated (not a live-cluster production deployment).",
     stack: [
       "FastAPI",
       "PostgreSQL · pgvector",
       "Gemini 2.5 Flash",
       "RAG",
+      "LangChain",
+      "Kubernetes",
       "GitHub Actions",
       "Render · Resend",
     ],
     metrics: [
       { label: "Symbols", value: "~130 / day" },
-      { label: "Tests", value: "135 passing" },
+      { label: "Tests", value: "146 passing" },
       { label: "LLM", value: "Gemini 2.5" },
       { label: "Vector store", value: "pgvector" },
     ],
-    footer: "135 tests · offline retrieval evaluation · read-only MCP tools",
+    footer: "146 tests · LangChain integration · validated Kubernetes manifests",
     github: "https://github.com/prabhathv07/finsight",
     featured: true,
     caseStudy: {
@@ -146,6 +148,7 @@ export const projects: Project[] = [
         "Resend delivers email to confirmed subscribers",
         "Separate RAG endpoint: user question → embed → pgvector similarity search → cited answer",
         "Offline retrieval evaluation on a 36-chunk, 28-query fixture; read-only MCP tools for briefing search, symbol history, symbol comparison, and indicator explanations",
+        "LangChain custom retriever, structured tools, and structured answer chain with citation validation; Kubernetes Kustomize manifests with probes, resource limits, and ConfigMap/Secret wiring, validated but not deployed to a live cluster",
       ],
       solution: [
         "Chose Gemini 2.5 Flash over larger models — cheaper, fast enough for the batch, quality was fine for structured commentary",
@@ -155,7 +158,7 @@ export const projects: Project[] = [
       ],
       results: [
         "Running every weekday since launch, ~130 symbols per run, live on Render",
-        "135 automated tests covering the briefing, retrieval, evaluation, and MCP tool paths",
+        "146 automated tests covering the briefing, retrieval, evaluation, MCP tool, LangChain, and Kubernetes manifest paths",
         "Reranked hybrid retrieval reached Recall@5 1.000, MRR 0.964, and nDCG@5 0.914 on the offline fixture; this is sample-fixture evidence, not a production-quality claim",
         "RAG layer answers plain-English questions over the briefing history with date citations",
       ],
@@ -207,8 +210,8 @@ export const projects: Project[] = [
     category: "Data Engineering",
     tag: "Medallion Architecture",
     description:
-      "Data engineering pipeline over 5.97M real NYC TLC Yellow Taxi trips (Jan–Feb 2024): raw Parquet → PySpark/DuckDB pipeline, ported to Snowflake stage/COPY bronze and SQL silver → dbt gold marts → tested incremental merge, snapshot, and freshness checks. The Snowflake run reconciled 5,972,150 bronze and 5,443,386 silver rows at 0.04 credits, with 30 dbt data tests and a dbt build passing 39 checks twice.",
-    stack: ["PySpark", "Snowflake", "dbt", "DuckDB", "Airflow", "Streamlit"],
+      "Data engineering pipeline over 5.97M real NYC TLC Yellow Taxi trips (Jan–Feb 2024): raw Parquet → PySpark/DuckDB pipeline, ported to Snowflake stage/COPY bronze and SQL silver → dbt gold marts → tested incremental merge, snapshot, and freshness checks. The Snowflake run reconciled 5,972,150 bronze and 5,443,386 silver rows at 0.04 credits, with 30 dbt data tests and a dbt build passing 39 checks twice. A streaming layer adds an idempotent Kafka replay producer, Flink event-time demand windows, and Spark Structured Streaming reconciliation, covered by 13 offline tests and a smoke fixture; the live streaming stack has not been run yet.",
+    stack: ["PySpark", "Snowflake", "dbt", "Apache Kafka", "Apache Flink", "Spark Streaming", "DuckDB", "Airflow", "Streamlit"],
     metrics: [
       { label: "Clean trips", value: "5.44M" },
       { label: "dbt data tests", value: "30" },
@@ -227,6 +230,7 @@ export const projects: Project[] = [
         "Gold: dbt models building trip facts + zone dimensions in DuckDB and Snowflake, with incremental merge, SCD2 snapshot, freshness, and clustering",
         "30 dbt data tests running as part of the build, with the Snowflake dbt build passing 39 checks twice",
         "Airflow DAG orchestrates the whole thing on a daily schedule",
+        "Streaming layer: idempotent Kafka replay producer with versioned events, Flink 15-minute event-time demand windows with watermarks, and Spark Structured Streaming micro-batch reconciliation with checkpointing and deduplication (13 offline tests and smoke fixture; live stack not run yet)",
         "Streamlit dashboard reads directly from DuckDB for exploratory views",
       ],
       solution: [
@@ -248,13 +252,15 @@ export const projects: Project[] = [
     category: "LLM Alignment",
     tag: "Featured · LLM Data Pipeline",
     description:
-      "Adapted the SelfOSSInstruct methodology from the StarCoder2 paper to generate a TypeScript instruction-tuning dataset. Extracted functions from The Stack v2 using tree-sitter AST parsing and TypeScript compiler type-checking, then ran an S→C→I→R chain (Seed → Concepts → Instructions → Responses) via StarCoder2-3B on a T4 GPU. Produced 448 complete instruction-response pairs from 5,791 type-checked seeds. Filtered final outputs with model-based quality scoring.",
+      "Adapted the SelfOSSInstruct methodology from the StarCoder2 paper to generate a TypeScript instruction-tuning dataset. Extracted functions from The Stack v2 using tree-sitter AST parsing and TypeScript compiler type-checking, then ran an S→C→I→R chain (Seed → Concepts → Instructions → Responses) via StarCoder2-3B on a T4 GPU. Produced 448 complete instruction-response pairs from 5,791 type-checked seeds. Filtered final outputs with model-based quality scoring. A PEFT/LoRA fine-tuning stage adds prompt-masked instruction formatting and held-out evaluation; a small CPU smoke run improved held-out perplexity from 31.84 to 19.90 with 0.49% trainable parameters, without fine-tuning StarCoder2 itself.",
     stack: [
       "vLLM",
       "Hugging Face",
       "tree-sitter",
       "StarCoder2-3B",
       "Arrow / Datasets",
+      "PEFT / LoRA",
+      "Fine-Tuning",
       "Python",
     ],
     metrics: [
@@ -263,7 +269,7 @@ export const projects: Project[] = [
       { label: "Pairs", value: "448" },
       { label: "Inference", value: "vLLM · bs 32" },
     ],
-    footer: "30k files → 5,791 seeds → 448 pairs",
+    footer: "30k files → 5,791 seeds → 448 pairs · PEFT/LoRA CPU smoke run",
     github: "https://github.com/prabhathv07/StarCoder2-Self-Alignment-Pipeline",
     featured: true,
     caseStudy: {
@@ -287,6 +293,7 @@ export const projects: Project[] = [
         "448 complete instruction-response pairs from 5,791 type-checked seeds",
         "Full pipeline reproducible on a single T4 GPU (~$0.35/hour)",
         "Documented the stage-by-stage filtering and generation process so the experiment can be reviewed and repeated",
+        "PEFT/LoRA pipeline with held-out loss/perplexity evaluation; CPU smoke run on DistilGPT2 improved perplexity 31.84 to 19.90 with 0.49% trainable parameters (small-scale proof, not a StarCoder2 fine-tune)",
       ],
     },
   },
