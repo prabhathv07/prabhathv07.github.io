@@ -55,12 +55,13 @@ export default function Contact() {
                 Let&apos;s work together.
               </h2>
               <p className="text-base text-[color:var(--fg-dim)] leading-[1.7] mb-8">
-                I&apos;m actively looking for full-time roles as a{" "}
-                <strong className="text-[color:var(--fg)] font-medium">Data Scientist</strong>,{" "}
-                <strong className="text-[color:var(--fg)] font-medium">AI Engineer</strong>,{" "}
-                <strong className="text-[color:var(--fg)] font-medium">ML Engineer</strong>, or{" "}
-                <strong className="text-[color:var(--fg)] font-medium">Data Engineer</strong>.
-                Based in East Newark, NJ. Onsite, hybrid, or remote — anywhere in the US.
+                I&apos;m interested in{" "}
+                <strong className="text-[color:var(--fg)] font-medium">AI/ML Engineer</strong> and{" "}
+                <strong className="text-[color:var(--fg)] font-medium">ML Engineer</strong> roles
+                where I can contribute my experience in LLM applications, NLP, model
+                evaluation, and data pipelines. I&apos;m also open to Data Scientist and Data
+                Engineer roles where the fit is strong. Based in East Newark, NJ. Onsite,
+                hybrid, or remote — anywhere in the US.
               </p>
 
               <div className="space-y-2.5 mb-8">

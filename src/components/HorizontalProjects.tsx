@@ -266,7 +266,7 @@ function EndingCard() {
           End of featured
         </div>
         <p className="font-display text-xl md:text-2xl text-[color:var(--fg)] leading-tight tracking-[-0.01em] mb-4">
-          More projects on GitHub — analytics, MLOps, distributed pipelines.
+          More projects on GitHub — analytics, ML, and data pipelines.
         </p>
         <a
           href="https://github.com/prabhathv07"

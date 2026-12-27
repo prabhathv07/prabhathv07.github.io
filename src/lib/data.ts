@@ -2,8 +2,8 @@ export const personal = {
   name: "Prabhath Vinay Vipparthi",
   firstName: "Prabhath",
   lastName: "Vipparthi",
-  role: "AI/ML Engineer & Data Scientist",
-  tagline: "Think in data. Ship systems that explain themselves.",
+  role: "AI/ML Engineer",
+  tagline: "Practical ML, measured carefully.",
   location: "East Newark, NJ",
   email: "prabhathvipparthi7@gmail.com",
   phone: "973-418-9427",
@@ -15,10 +15,10 @@ export const personal = {
 };
 
 export const heroBio =
-  "AI/ML Engineer and Data Scientist with 4 years of experience at Scale AI and HCLTech. MS Data Science, NJIT (GPA 3.7, May 2026). I work end-to-end — production ML pipelines, NLP systems, RAG over pgvector, distributed data engineering over millions of rows, and models with clear SHAP explanations. I care about the math, the tests, and shipping work that holds up.";
+  "AI/ML Engineer with about four years of experience across Scale AI and HCLTech. My work includes LLM/RAG applications, NLP classification, model evaluation, and data pipelines. Previously a Data Scientist at HCLTech. M.S. in Data Science, NJIT.";
 
 export const heroNote =
-  "Actively seeking full-time AI/ML Engineer, Data Scientist, Data Engineer, and ML Engineer roles. Based in East Newark, NJ. Onsite, hybrid, or remote — anywhere in the US.";
+  "Interested in AI/ML Engineer and ML Engineer roles, and in Data Scientist or Data Engineer roles where the fit is strong. Based in East Newark, NJ. Onsite, hybrid, or remote — anywhere in the US.";
 
 export const stats = [
   {
@@ -27,9 +27,9 @@ export const stats = [
     note: "NYC TLC trip data · medallion architecture",
   },
   {
-    value: "623",
-    label: "Automated tests",
-    note: "Unit, integration, and end-to-end coverage",
+    value: "654",
+    label: "Tests & data checks",
+    note: "Badge 351 · FinSight 135 · user management 138 · taxi 30",
   },
   {
     value: "~130",
@@ -37,14 +37,14 @@ export const stats = [
     note: "FinSight pre-market briefing pipeline",
   },
   {
-    value: "8",
-    label: "Projects shipped",
-    note: "Analytics, ML, data engineering, and AI",
+    value: "7",
+    label: "Projects shown",
+    note: "AI, ML, analytics, and data engineering",
   },
 ];
 
 export const summary =
-  "I'm Prabhath Vinay Vipparthi, an AI/ML Engineer and Data Scientist with 4 years of experience across Scale AI and HCLTech. MS Data Science from NJIT (GPA 3.7, May 2026). I work across the full data stack — building production ML pipelines, NLP systems, and RAG-powered platforms at Scale AI; enterprise churn modeling and forecasting at HCLTech; and personal projects spanning 5.97M-row medallion pipelines, statistical experiments on real e-commerce data, and distributed Hadoop analytics. I care about doing things properly — the math, the tests, and models that don't just score well but tell you why they made the call.";
+  "I'm Prabhath Vinay Vipparthi, an AI/ML Engineer with about four years of experience across Scale AI and HCLTech. My work includes LLM/RAG applications, NLP classification, model evaluation, and data pipelines. Previously, as a Data Scientist at HCLTech, I worked on churn modeling, forecasting, and analytical data workflows. I hold an M.S. in Data Science from NJIT and focus on practical, well-tested ML work.";
 
 export type Experience = {
   title: string;
@@ -67,9 +67,8 @@ export const experiences: Experience[] = [
       "Built classification models (Scikit-learn, PyTorch) with cross-validation, precision/recall analysis, and threshold tuning to improve minority-class detection.",
       "Integrated Hugging Face transformers and embeddings for text classification and semantic evaluation, reducing manual review activity by 25%.",
       "Implemented embedding-based retrieval workflows and Python REST APIs for similarity search and AI/LLM evaluation.",
-      "Supported model deployment using MLflow, Docker, Kubernetes, Azure, and Databricks.",
+      "Supported deployment and monitoring using MLflow, Docker, Azure, Databricks, and Vertex AI.",
       "Monitored model quality, data drift, latency, and pipeline failures; optimized PySpark workloads reducing processing time by 28%.",
-      "Created Power BI dashboards tracking AI/ML performance, data-quality trends, and business KPIs.",
     ],
   },
   {
@@ -84,7 +83,7 @@ export const experiences: Experience[] = [
       "Built and compared Logistic Regression, Random Forest, and Gradient Boosting classifiers with cross-validation and ROC-AUC, improving high-risk customer recall by 18%.",
       "Developed demand forecasting models reducing forecast error by ~15%, supporting operational planning.",
       "Processed 250K+ transaction records with PySpark and Databricks, cutting recurring batch runtime by 35%.",
-      "Automated data and model workflows using Airflow, AWS, and MLflow; delivered Tableau dashboards covering churn segments, forecasts, and KPIs.",
+      "Automated data and model workflows using Airflow, AWS, and MLflow to support recurring churn and forecast analysis.",
     ],
   },
 ];
@@ -114,6 +113,56 @@ export type Project = {
 export const projects: Project[] = [
   {
     number: "01",
+    title: "FinSight — Pre-Market Intelligence Platform",
+    category: "AI / RAG",
+    tag: "Featured · Live Project",
+    description:
+      "Live pre-market briefing project that runs every weekday morning. It processes about 130 symbols, computes RSI and moving-average indicators, generates commentary with Gemini 2.5 Flash, stores briefings in Postgres with pgvector, and emails confirmed subscribers via Resend. A retrieval-augmented Q&A layer answers questions over briefing history with inline date citations. Retrieval quality was evaluated on an offline fixture, and read-only MCP tools expose briefing and symbol data for inspection.",
+    stack: [
+      "FastAPI",
+      "PostgreSQL · pgvector",
+      "Gemini 2.5 Flash",
+      "RAG",
+      "GitHub Actions",
+      "Render · Resend",
+    ],
+    metrics: [
+      { label: "Symbols", value: "~130 / day" },
+      { label: "Tests", value: "135 passing" },
+      { label: "LLM", value: "Gemini 2.5" },
+      { label: "Vector store", value: "pgvector" },
+    ],
+    footer: "135 tests · offline retrieval evaluation · read-only MCP tools",
+    github: "https://github.com/prabhathv07/finsight",
+    featured: true,
+    caseStudy: {
+      problem:
+        "I wanted a pre-market brief that read like it was written for me — not a generic newsletter. Something that ingested my watchlist every morning, computed the indicators I actually use (RSI, moving averages), and turned raw numbers into a paragraph of context. And it had to be cheap to run, because I wasn't paying $50/month for it.",
+      architecture: [
+        "GitHub Actions cron triggers weekday morning at market open",
+        "FastAPI service pulls ~130 symbols, computes RSI + moving-average indicators",
+        "Gemini 2.5 Flash generates per-symbol commentary from the indicator payload",
+        "Everything persists to PostgreSQL with pgvector — briefings, embeddings, subscriber list",
+        "Resend delivers email to confirmed subscribers",
+        "Separate RAG endpoint: user question → embed → pgvector similarity search → cited answer",
+        "Offline retrieval evaluation on a 36-chunk, 28-query fixture; read-only MCP tools for briefing search, symbol history, symbol comparison, and indicator explanations",
+      ],
+      solution: [
+        "Chose Gemini 2.5 Flash over larger models — cheaper, fast enough for the batch, quality was fine for structured commentary",
+        "pgvector instead of a dedicated vector DB — one Postgres, one connection pool, one thing to monitor",
+        "Confirmed opt-in only. No spam list, no scraping — real subscribers with an unsubscribe link",
+        "Inline date citations on RAG answers so users can trace claims back to specific briefings",
+      ],
+      results: [
+        "Running every weekday since launch, ~130 symbols per run, live on Render",
+        "135 automated tests covering the briefing, retrieval, evaluation, and MCP tool paths",
+        "Reranked hybrid retrieval reached Recall@5 1.000, MRR 0.964, and nDCG@5 0.914 on the offline fixture; this is sample-fixture evidence, not a production-quality claim",
+        "RAG layer answers plain-English questions over the briefing history with date citations",
+      ],
+    },
+  },
+  {
+    number: "02",
     title: "AI Digital Badge Classification — NJIT Graduate Capstone",
     category: "NLP / AI Systems",
     tag: "Featured · NJIT Graduate Capstone",
@@ -140,10 +189,10 @@ export const projects: Project[] = [
         "React/Vite reviewer UI for human-in-the-loop overrides; SQLite persistence. The public showcase repo CI only checks the sanitized excerpts; it does not run the capstone team test suite",
       ],
       solution: [
-        "Chose deterministic rules over end-to-end LLM for the classification core so every prediction is inspectable and reproducible",
+        "Chose deterministic rules over an LLM-only approach for the classification core so every prediction is inspectable and reproducible",
         "Kept the LLM stub as a fallback for edge cases the rules don't cover — never as the primary path",
         "Built the audit log first, before the models, because that's what the compliance team needed to sign off",
-        "351-test capstone team suite covering unit, integration, and end-to-end paths in the full capstone codebase, which is not included in the public showcase repo",
+        "351-test capstone team suite covering unit, integration, and full workflow paths in the full capstone codebase, which is not included in the public showcase repo",
       ],
       results: [
         "Confidence-scored classification across all three dimensions, validated on a 20-badge human-labeled evaluation set with human review",
@@ -153,60 +202,53 @@ export const projects: Project[] = [
     },
   },
   {
-    number: "02",
-    title: "FinSight — Pre-Market Intelligence Platform",
-    category: "AI / RAG",
-    tag: "Featured · Production",
+    number: "03",
+    title: "NYC Taxi Medallion Data Pipeline",
+    category: "Data Engineering",
+    tag: "Medallion Architecture",
     description:
-      "Production pre-market briefing system that runs every weekday morning. Ingests ~130 symbols, computes RSI and moving-average indicators, generates commentary with Gemini 2.5 Flash, stores everything in Postgres with pgvector, and emails confirmed subscribers via Resend. A retrieval-augmented Q&A layer answers plain-English questions over the full briefing history with inline date citations.",
-    stack: [
-      "FastAPI",
-      "PostgreSQL · pgvector",
-      "Gemini 2.5 Flash",
-      "RAG",
-      "GitHub Actions",
-      "Render · Resend",
-    ],
+      "Data engineering pipeline over 5.97M real NYC TLC Yellow Taxi trips (Jan–Feb 2024): raw Parquet → PySpark/DuckDB pipeline, ported to Snowflake stage/COPY bronze and SQL silver → dbt gold marts → tested incremental merge, snapshot, and freshness checks. The Snowflake run reconciled 5,972,150 bronze and 5,443,386 silver rows at 0.04 credits, with 30 dbt data tests and a dbt build passing 39 checks twice.",
+    stack: ["PySpark", "Snowflake", "dbt", "DuckDB", "Airflow", "Streamlit"],
     metrics: [
-      { label: "Symbols", value: "~130 / day" },
-      { label: "Tests", value: "104 passing" },
-      { label: "LLM", value: "Gemini 2.5" },
-      { label: "Vector store", value: "pgvector" },
+      { label: "Clean trips", value: "5.44M" },
+      { label: "dbt data tests", value: "30" },
+      { label: "Revenue", value: "$149.1M" },
+      { label: "Warehouse", value: "Snowflake + DuckDB" },
     ],
-    footer: "Live on Render",
-    github: "https://github.com/prabhathv07/finsight",
+    footer: "5.97M rows · 30 dbt data tests · Snowflake PASS=39 twice",
+    github: "https://github.com/prabhathv07/nyc-taxi-pipeline",
     featured: true,
     caseStudy: {
       problem:
-        "I wanted a pre-market brief that read like it was written for me — not a generic newsletter. Something that ingested my watchlist every morning, computed the indicators I actually use (RSI, moving averages), and turned raw numbers into a paragraph of context. And it had to be cheap to run, because I wasn't paying $50/month for it.",
+        "Two months of NYC TLC Yellow Taxi trips — 5.97M rows of real fleet data. The point wasn't the analysis (Manhattan makes most of the revenue, no surprise); it was building a pipeline that could actually be trusted. Something with tests, lineage, and a warehouse layer, not just a notebook full of pandas.",
       architecture: [
-        "GitHub Actions cron triggers weekday morning at market open",
-        "FastAPI service pulls ~130 symbols, computes RSI + moving-average indicators",
-        "Gemini 2.5 Flash generates per-symbol commentary from the indicator payload",
-        "Everything persists to PostgreSQL with pgvector — briefings, embeddings, subscriber list",
-        "Resend delivers email to confirmed subscribers",
-        "Separate RAG endpoint: user question → embed → pgvector similarity search → cited answer",
+        "Bronze: raw Parquet files from TLC dropped into object storage",
+        "Silver: PySpark cleaning — nulls, outliers, timezone alignment, fare validation",
+        "Gold: dbt models building trip facts + zone dimensions in DuckDB and Snowflake, with incremental merge, SCD2 snapshot, freshness, and clustering",
+        "30 dbt data tests running as part of the build, with the Snowflake dbt build passing 39 checks twice",
+        "Airflow DAG orchestrates the whole thing on a daily schedule",
+        "Streamlit dashboard reads directly from DuckDB for exploratory views",
       ],
       solution: [
-        "Chose Gemini 2.5 Flash over larger models — cheaper, fast enough for the batch, quality was fine for structured commentary",
-        "pgvector instead of a dedicated vector DB — one Postgres, one connection pool, one thing to monitor",
-        "Confirmed opt-in only. No spam list, no scraping — real subscribers with an unsubscribe link",
-        "Inline date citations on RAG answers so users can trace claims back to specific briefings",
+        "Medallion architecture on purpose — makes each layer's contract obvious, and lets one layer break without corrupting the others",
+        "DuckDB for fast local iteration, Snowflake for warehouse execution: internal stage PUT, COPY INTO bronze, SQL silver, dbt gold, auto-suspend, and resource-monitor cost control",
+        "dbt tests over hand-written SQL checks — declarative, self-documenting, break the build when they fail",
+        "Airflow instead of cron so the DAG's failure modes are inspectable",
       ],
       results: [
-        "Running every weekday since launch, ~130 symbols per run, live on Render",
-        "104 automated tests covering the ingest → commentary → email pipeline",
-        "RAG layer answers plain-English questions over the full briefing history",
+        "5.44M clean trips after silver-layer filtering (out of 5.97M raw)",
+        "Snowflake dbt build PASS=39 twice; revenue reconciled to $149,135,136.96 at 0.04 credits",
+        "Manhattan drives 75% of total revenue ($111.9M of $149.1M)",
       ],
     },
   },
   {
-    number: "03",
+    number: "04",
     title: "StarCoder2 Self-Alignment Pipeline",
     category: "LLM Alignment",
-    tag: "Featured · Research",
+    tag: "Featured · LLM Data Pipeline",
     description:
-      "Implemented the SelfOSSInstruct methodology from the StarCoder2 paper to generate a TypeScript instruction-tuning dataset. Extracted functions from The Stack v2 using tree-sitter AST parsing and TypeScript compiler type-checking, then ran an S→C→I→R chain (Seed → Concepts → Instructions → Responses) via StarCoder2-3B on a T4 GPU. Produced 448 complete instruction-response pairs from 5,791 type-checked seeds. Filtered final outputs with model-based quality scoring.",
+      "Adapted the SelfOSSInstruct methodology from the StarCoder2 paper to generate a TypeScript instruction-tuning dataset. Extracted functions from The Stack v2 using tree-sitter AST parsing and TypeScript compiler type-checking, then ran an S→C→I→R chain (Seed → Concepts → Instructions → Responses) via StarCoder2-3B on a T4 GPU. Produced 448 complete instruction-response pairs from 5,791 type-checked seeds. Filtered final outputs with model-based quality scoring.",
     stack: [
       "vLLM",
       "Hugging Face",
@@ -226,7 +268,7 @@ export const projects: Project[] = [
     featured: true,
     caseStudy: {
       problem:
-        "The StarCoder2 paper describes SelfOSSInstruct — using a model to bootstrap its own instruction-tuning dataset from raw source code. I wanted to reproduce it end-to-end for TypeScript on modest hardware (single T4 GPU), and understand what actually holds the pipeline together vs. what the paper glosses over.",
+        "The StarCoder2 paper describes SelfOSSInstruct — using a model to bootstrap its own instruction-tuning dataset from raw source code. I wanted to reproduce the main pipeline stages for TypeScript on modest hardware (single T4 GPU) and understand the practical filtering and inference steps involved.",
       architecture: [
         "The Stack v2 as raw source: 30,000 TypeScript files sampled",
         "tree-sitter AST parser extracts individual function definitions",
@@ -244,48 +286,7 @@ export const projects: Project[] = [
       results: [
         "448 complete instruction-response pairs from 5,791 type-checked seeds",
         "Full pipeline reproducible on a single T4 GPU (~$0.35/hour)",
-        "Pattern generalizes to any typed language with an AST parser + type checker",
-      ],
-    },
-  },
-  {
-    number: "04",
-    title: "NYC Taxi Medallion Data Pipeline",
-    category: "Data Engineering",
-    tag: "Medallion Architecture",
-    description:
-      "End-to-end data engineering pipeline over 5.97M real NYC TLC Yellow Taxi trips (Jan–Feb 2024): raw Parquet → PySpark/DuckDB pipeline, ported to Snowflake stage/COPY bronze and SQL silver → dbt gold marts → tested incremental merge, snapshot, and freshness checks. Snowflake run reconciled 5,972,150 bronze and 5,443,386 silver rows at 0.04 credits. Analysis surfaced Manhattan as 75% of total revenue ($111.9M of $149.1M).",
-    stack: ["PySpark", "Snowflake", "dbt", "DuckDB", "Airflow", "Streamlit"],
-    metrics: [
-      { label: "Clean trips", value: "5.44M" },
-      { label: "DQ tests", value: "23" },
-      { label: "Revenue", value: "$149.1M" },
-      { label: "Warehouse", value: "Snowflake + DuckDB" },
-    ],
-    footer: "5.97M rows · medallion architecture",
-    github: "https://github.com/prabhathv07/nyc-taxi-pipeline",
-    featured: true,
-    caseStudy: {
-      problem:
-        "Two months of NYC TLC Yellow Taxi trips — 5.97M rows of real fleet data. The point wasn't the analysis (Manhattan makes most of the revenue, no surprise); it was building a pipeline that could actually be trusted. Something with tests, lineage, and a warehouse layer, not just a notebook full of pandas.",
-      architecture: [
-        "Bronze: raw Parquet files from TLC dropped into object storage",
-        "Silver: PySpark cleaning — nulls, outliers, timezone alignment, fare validation",
-        "Gold: dbt models building trip facts + zone dimensions in DuckDB and Snowflake, with incremental merge, SCD2 snapshot, freshness, and clustering",
-        "23 dbt data-quality tests running as part of every build",
-        "Airflow DAG orchestrates the whole thing on a daily schedule",
-        "Streamlit dashboard reads directly from DuckDB for exploratory views",
-      ],
-      solution: [
-        "Medallion architecture on purpose — makes each layer's contract obvious, and lets one layer break without corrupting the others",
-        "DuckDB for fast local iteration, Snowflake for warehouse execution: internal stage PUT, COPY INTO bronze, SQL silver, dbt gold, auto-suspend, and resource-monitor cost control",
-        "dbt tests over hand-written SQL checks — declarative, self-documenting, break the build when they fail",
-        "Airflow instead of cron so the DAG's failure modes are inspectable",
-      ],
-      results: [
-        "5.44M clean trips after silver-layer filtering (out of 5.97M raw)",
-        "Snowflake dbt build PASS=39 twice; revenue reconciled to $149,135,136.96 at 0.04 credits",
-        "Manhattan drives 75% of total revenue ($111.9M of $149.1M)",
+        "Documented the stage-by-stage filtering and generation process so the experiment can be reviewed and repeated",
       ],
     },
   },
@@ -295,7 +296,7 @@ export const projects: Project[] = [
     category: "Analytics",
     tag: "Experimentation",
     description:
-      "End-to-end SQL analysis on real Olist Brazilian e-commerce data (99,441 orders across 96,096 customers). Six DuckDB window-function queries power a monthly cohort retention matrix. A formal power analysis and two-proportion z-test confirmed a payment-method retention hypothesis as null (p = 0.76) with 80% statistical power on a 0.34 pp minimum detectable effect.",
+      "SQL analysis on real Olist Brazilian e-commerce data (99,441 orders across 96,096 customers). Six DuckDB window-function queries power a monthly cohort retention matrix. A formal power analysis and two-proportion z-test confirmed a payment-method retention hypothesis as null (p = 0.76) with 80% statistical power on a 0.34 pp minimum detectable effect.",
     stack: ["DuckDB", "statsmodels", "scipy", "pandas", "Window functions"],
     metrics: [
       { label: "Customers", value: "96k" },
@@ -312,7 +313,7 @@ export const projects: Project[] = [
     category: "Machine Learning",
     tag: "Finance",
     description:
-      "End-to-end classification pipeline on 20,000 loan applications (36 features, 76.1% rejection baseline). Applied SMOTE on training folds only to avoid data leakage. Compared 6 models — Logistic Regression, Decision Tree, Random Forest, SVM, KNN, and ANN — with GridSearchCV. SHAP identified CreditScore, AnnualIncome, and DebtToIncomeRatio as top predictors, packaged for compliance-ready reporting.",
+      "Classification project on 20,000 loan applications (36 features, 76.1% rejection baseline). Applied SMOTE on training folds only to avoid data leakage. Compared 6 models — Logistic Regression, Decision Tree, Random Forest, SVM, KNN, and ANN — with GridSearchCV. SHAP identified CreditScore, AnnualIncome, and DebtToIncomeRatio as top predictors, summarized in a clear model report.",
     stack: ["SMOTE", "SHAP", "Scikit-learn", "TensorFlow", "GridSearchCV"],
     metrics: [
       { label: "Records", value: "20k" },
@@ -325,28 +326,11 @@ export const projects: Project[] = [
   },
   {
     number: "07",
-    title: "Cryptocurrency Market Analysis on Hadoop",
-    category: "Big Data",
-    tag: "Distributed Systems",
-    description:
-      "Three distributed MapReduce jobs in Java analyzing 2 GB of historical OHLCV tick data across 100+ cryptocurrency pairs (Binance, Apr–Aug 2024) on a multi-node AWS EC2 Hadoop cluster. Jobs surface volatility rankings, worst-performing assets by open-to-close change, and cumulative volume leaders with peak timestamps.",
-    stack: ["Hadoop", "MapReduce", "Java", "HDFS", "AWS EC2"],
-    metrics: [
-      { label: "Data", value: "2 GB" },
-      { label: "Pairs", value: "100+" },
-      { label: "MR jobs", value: "3" },
-      { label: "Cluster", value: "Multi-node" },
-    ],
-    footer: "3 MR jobs · multi-node cluster",
-    github: "https://github.com/prabhathv07/crypto-hadoop-analysis",
-  },
-  {
-    number: "08",
     title: "User Management System",
     category: "Backend",
     tag: "DevOps · CI/CD",
     description:
-      "FastAPI + PostgreSQL backend with JWT OAuth2 authentication, role-based access control (Admin, Manager, User), and profile-completion tracking. Diagnosed and resolved 5 critical production bugs across CI failures, unique-constraint violations, routing 404s, nested transaction errors, and mocking issues. Added 10 edge-case tests (138 passing) and shipped full CI/CD with GitHub Actions and Docker.",
+      "FastAPI + PostgreSQL backend project with JWT OAuth2 authentication, role-based access control (Admin, Manager, User), and profile-completion tracking. Worked through CI failures, unique-constraint violations, routing 404s, nested transaction errors, and mocking issues. Added 10 edge-case tests, bringing the suite to 138 passing tests, and set up CI/CD with GitHub Actions and Docker.",
     stack: ["FastAPI", "PostgreSQL", "Docker", "GitHub Actions", "SQLAlchemy"],
     metrics: [
       { label: "Tests", value: "138" },
@@ -376,7 +360,7 @@ export type SkillGroup = {
 export const skills: SkillGroup[] = [
   {
     category: "Languages",
-    items: ["Python", "SQL", "Java", "TypeScript", "PySpark", "Pandas", "NumPy", "SciPy"],
+    items: ["Python", "SQL", "TypeScript"],
   },
   {
     category: "ML, DL & NLP",
@@ -414,10 +398,8 @@ export const skills: SkillGroup[] = [
       "LangChain",
       "LangSmith",
       "OpenAI API",
-      "Azure OpenAI",
       "Google Gemini",
       "vLLM",
-      "Gradio",
     ],
   },
   {
@@ -433,8 +415,6 @@ export const skills: SkillGroup[] = [
       "Snowflake",
       "Airflow",
       "DuckDB",
-      "Hadoop",
-      "Tree-sitter",
       "Medallion Architecture",
       "ETL / ELT",
       "Data Quality Validation",
@@ -448,11 +428,7 @@ export const skills: SkillGroup[] = [
       "Kubernetes",
       "Vertex AI",
       "Azure",
-      "Azure AI Search",
       "AWS",
-      "SageMaker",
-      "Amazon S3",
-      "Model Serving",
       "Model Monitoring",
       "Data Drift Detection",
       "CI/CD",
@@ -472,7 +448,6 @@ export const skills: SkillGroup[] = [
       "pgvector",
       "SQLAlchemy",
       "SQLite",
-      "dbt tests",
       "React / Vite",
     ],
   },
@@ -508,72 +483,4 @@ export type Certification = {
   description?: string;
 };
 
-export const certifications: Certification[] = [
-  {
-    title: "AI Fluency for Builders",
-    issuer: "Anthropic Education",
-    date: "Jul 2026",
-    verify: "https://verify.skilljar.com/c/v4retfah555v",
-    description:
-      "Covers how to design and build production-ready systems using Claude — prompt engineering, tool use, multi-step pipelines, and responsible deployment patterns.",
-    featured: true,
-  },
-  {
-    title: "Introduction to Agent Skills",
-    issuer: "Anthropic Education",
-    date: "Jul 2026",
-    verify: "https://verify.skilljar.com/c/w7htfdpog5w3",
-    description:
-      "Hands-on course covering agentic AI design patterns, tool-calling, memory management, and orchestrating multi-step Claude agent workflows.",
-    featured: true,
-  },
-  {
-    title: "AI Fluency: Framework & Foundations",
-    issuer: "Anthropic Education",
-    date: "Jul 2026",
-    verify: "https://verify.skilljar.com/c/dkrh6ss5mx5b",
-    description:
-      "Core conceptual framework for understanding large language models, their capabilities and limitations, safety considerations, and effective evaluation strategies.",
-  },
-  {
-    title: "Claude Code in Action",
-    issuer: "Anthropic Education",
-    date: "2026",
-    description:
-      "Practical course on using Claude Code for agentic software development — AI-assisted coding, project automation, and real-world engineering workflows.",
-  },
-  {
-    title: "Claude Platform 101",
-    issuer: "Anthropic Education",
-    date: "2026",
-    description:
-      "Foundation course on the Claude API, platform capabilities, and building AI-powered applications on Anthropic's developer platform.",
-  },
-  {
-    title: "Supervised Machine Learning: Regression and Classification",
-    issuer: "DeepLearning.AI · Stanford · Andrew Ng",
-    date: "Feb 2025 · Coursera",
-    verify: "https://coursera.org/verify/66B4T6HFYKDC",
-    description:
-      "Covers linear and logistic regression, gradient descent, regularization, and neural network fundamentals — the core curriculum from the original Coursera Machine Learning course.",
-    featured: true,
-  },
-  {
-    title: "Google Cloud Network Engineer Professional",
-    issuer: "Coursera",
-    date: "Nov 2022",
-    verify: "https://coursera.org/verify/professional-cert/JT4HRNA839CC",
-  },
-  {
-    title: "AWS Cloud Virtual Internship",
-    issuer: "AWS Academy · EduSkills · AICTE",
-    date: "Oct — Dec 2021",
-  },
-  {
-    title: "Salesforce Administrator Virtual Internship",
-    issuer: "SmartInternz · AICTE",
-    date: "Aug — Oct 2022",
-    verify:
-      "https://smartinternz.com/internships/salesforce_certificates/9d201c59e6aa7ee34e3f1e6e95669d02",
-  },
-];
+export const certifications: Certification[] = [];

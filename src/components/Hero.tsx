@@ -82,20 +82,20 @@ export default function Hero() {
             <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75 animate-ping" />
             <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500" />
           </span>
-          AI/ML Engineer · Data Scientist · East Newark, NJ · Anywhere in the US
+          AI/ML Engineer · LLM/RAG Systems · East Newark, NJ · Anywhere in the US
         </motion.div>
 
         {/* Cinematic headline */}
         <h1 className="font-display font-semibold text-[clamp(2.6rem,7.5vw,6rem)] leading-[1.02] text-[color:var(--fg)] mb-4 tracking-[-0.03em]">
           {reduced ? (
             <>
-              Data Scientist<br />
-              <span className="text-[color:var(--accent)]">&</span> AI Engineer
+              AI/ML Engineer<br />
+              <span className="text-[color:var(--accent)]">LLM &amp; RAG</span> Systems
             </>
           ) : (
             <>
               <SplitText delay={0.1} stagger={0.09} duration={1.0} className="block">
-                Data Scientist
+                AI/ML Engineer
               </SplitText>
               <SplitText
                 delay={0.55}
@@ -106,7 +106,7 @@ export default function Hero() {
                   i === 0 ? <span className="text-[color:var(--accent)]">{word}</span> : word
                 }
               >
-                & AI Engineer
+                LLM &amp; RAG Systems
               </SplitText>
             </>
           )}
@@ -131,12 +131,11 @@ export default function Hero() {
         >
           <div className="max-w-xl space-y-3">
             <p className="text-base text-[color:var(--fg-dim)] leading-[1.65]">
-              I have about four years of ML experience across HCLTech and Scale AI &mdash;
-              embedding retrieval and classification pipelines at{" "}
-              <span className="text-[color:var(--fg)] font-medium">Scale AI</span>, and
-              churn and demand-forecasting models at{" "}
-              <span className="text-[color:var(--fg)] font-medium">HCLTech</span> before that.
-              I completed my MS in Data Science at NJIT in May 2026.
+              AI/ML Engineer with about four years of experience across{" "}
+              <span className="text-[color:var(--fg)] font-medium">Scale AI</span> and{" "}
+              <span className="text-[color:var(--fg)] font-medium">HCLTech</span>. My work
+              includes LLM/RAG applications, NLP classification, model evaluation, and data
+              pipelines. Previously a Data Scientist at HCLTech. M.S. in Data Science, NJIT.
             </p>
           </div>
 

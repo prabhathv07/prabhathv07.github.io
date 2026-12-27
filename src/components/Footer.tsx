@@ -18,7 +18,7 @@ export default function Footer() {
             © {new Date().getFullYear()} {personal.name}
           </div>
           <div className="text-[11px] text-[color:var(--muted)]">
-            Data Scientist · AI Engineer · NJIT MS 2026
+            AI/ML Engineer · LLM/RAG Systems · NJIT M.S. 2026
           </div>
         </div>
 

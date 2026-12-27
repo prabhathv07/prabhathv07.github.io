@@ -6,7 +6,7 @@ const focuses = [
   {
     area: "ML & Modeling",
     items: [
-      "Classification & regression (scikit-learn, PyTorch, TensorFlow)",
+      "Classification & regression (scikit-learn, PyTorch)",
       "Cross-validation, precision/recall tuning, ROC-AUC",
       "Feature engineering, SMOTE, SHAP explainability",
     ],
@@ -14,7 +14,7 @@ const focuses = [
   {
     area: "NLP & AI Systems",
     items: [
-      "Transformers, Hugging Face, spaCy, embeddings",
+      "Transformers, Hugging Face, embeddings, semantic search",
       "RAG pipelines with pgvector and similarity search",
       "LLM evaluation, LLM-as-a-Judge, vLLM inference",
     ],
@@ -22,7 +22,7 @@ const focuses = [
   {
     area: "Data Engineering",
     items: [
-      "PySpark, Apache Spark, Databricks at scale",
+      "PySpark, Databricks, Delta Lake",
       "dbt, Apache Airflow, DuckDB, medallion architecture",
       "ETL pipelines, data quality tests, Apache Arrow",
     ],
@@ -31,7 +31,7 @@ const focuses = [
     area: "MLOps & Deployment",
     items: [
       "MLflow experiment tracking and model registry",
-      "Docker, Kubernetes, Azure, AWS, Render",
+      "Docker, Azure, AWS, Render",
       "Model monitoring, data drift detection, CI/CD",
     ],
   },
@@ -50,18 +50,17 @@ export default function Manifesto() {
                 About
               </div>
               <h2 className="font-display font-semibold text-3xl md:text-4xl text-[color:var(--fg)] leading-[1.15] mb-8">
-                Building ML systems
+                Practical ML work,
                 <br />
-                that work in production.
+                measured carefully.
               </h2>
               <div className="space-y-4 text-base text-[color:var(--fg-dim)] leading-[1.7]">
                 <p>
                   My path into ML started at HCLTech, sitting between business
                   stakeholders and the modelling team &mdash; turning &ldquo;we&rsquo;re
-                  losing customers&rdquo; into 30+ features, a Random Forest with
-                  cross-validated ROC-AUC, and a Tableau dashboard the ops team could
-                  actually read. Three years of that taught me the boring truth of
-                  production ML: the model is 20% of the work.
+                  losing customers&rdquo; into 30+ features and models evaluated with
+                  cross-validated ROC-AUC. That experience taught me to focus on clear
+                  problem definition, reliable data, and results stakeholders can understand.
                 </p>
                 <p>
                   At{" "}
@@ -70,23 +69,24 @@ export default function Manifesto() {
                   threshold tuning for minority-class recall, embedding retrieval over
                   Hugging Face transformers, and PySpark pipelines that got 28% lower processing time
                   once I stopped shuffling data unnecessarily. The tools change but the
-                  loop is the same: measure, ship, watch, fix.
+                  approach is practical: measure carefully, improve step by step, and monitor what changes.
                 </p>
                 <p>
-                  Outside work, I ship things end-to-end. A pre-market briefing platform
-                  running every weekday on ~130 symbols. A 5.97M-row NYC taxi pipeline
-                  with 30 dbt data tests and a Snowflake build passing 39 checks twice. A StarCoder2 self-alignment pipeline that
-                  distilled 30k TypeScript files into 448 instruction-response pairs.
-                  All on GitHub, all with the tests.
+                  Outside work, I build and maintain projects to strengthen my engineering
+                  skills and test ideas with real data. They include a pre-market briefing
+                  platform running every weekday on ~130 symbols, a 5.97M-row NYC taxi
+                  pipeline with 30 dbt data tests, and a StarCoder2 self-alignment pipeline
+                  that produced 448 instruction-response pairs from 30k TypeScript files.
                 </p>
                 <p>
                   I completed my{" "}
                   <strong className="text-[color:var(--fg)] font-medium">
                     MS in Data Science at NJIT
                   </strong>{" "}
-                  in May 2026 (GPA 3.7) and am looking for the next full-time role &mdash;
-                  data scientist, AI engineer, ML engineer, whichever title the team uses
-                  for &ldquo;this person owns the ML system end-to-end.&rdquo;
+                  in May 2026 (GPA 3.7). My focus is AI/ML Engineer roles where I can
+                  contribute to practical ML and LLM applications, work closely with product
+                  and engineering teams, and keep improving how models are evaluated,
+                  deployed, and monitored.
                 </p>
               </div>
             </div>

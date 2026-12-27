@@ -7,7 +7,6 @@ import HorizontalProjects from "@/components/HorizontalProjects";
 import Projects from "@/components/Projects";
 import Experience from "@/components/Experience";
 import Skills from "@/components/Skills";
-import Certifications from "@/components/Certifications";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import ProgressIndicator from "@/components/ProgressIndicator";
@@ -30,7 +29,6 @@ export default function Home() {
         <Projects />
         <Experience />
         <Skills />
-        <Certifications />
         <Contact />
       </main>
       <Footer />

@@ -3,12 +3,11 @@
 import { Marquee as MarqueeUI } from "@/components/ui/marquee";
 
 const tech = [
-  "Python", "PyTorch", "TensorFlow", "Scikit-learn", "Hugging Face",
-  "Transformers", "spaCy", "PySpark", "Apache Spark", "Databricks",
-  "dbt", "Airflow", "DuckDB", "PostgreSQL", "pgvector",
-  "FastAPI", "MLflow", "Docker", "Kubernetes", "Azure",
-  "AWS", "vLLM", "Gemini", "RAG", "SHAP",
-  "tree-sitter", "Streamlit", "Power BI",
+  "Python", "PyTorch", "Scikit-learn", "Hugging Face", "Transformers",
+  "PySpark", "Databricks", "Snowflake", "dbt", "Airflow",
+  "DuckDB", "PostgreSQL", "pgvector", "FastAPI", "MLflow",
+  "Docker", "Azure", "AWS", "vLLM", "Gemini",
+  "OpenAI API", "LangSmith", "RAG", "SHAP", "Streamlit",
 ];
 
 export default function Marquee() {
@@ -16,10 +15,10 @@ export default function Marquee() {
     <div className="border-t border-b border-[color:var(--border)] py-6 overflow-hidden bg-[color:var(--bg-surface)]/40">
       <div className="max-w-6xl mx-auto px-6 md:px-10 mb-3 flex items-center justify-between">
         <div className="text-[10px] font-mono uppercase tracking-[0.24em] text-[color:var(--muted)]">
-          Stack in production
+          Core stack
         </div>
         <div className="text-[10px] font-mono uppercase tracking-[0.24em] text-[color:var(--muted)] hidden sm:block">
-          {tech.length}+ tools
+          Professional and project work
         </div>
       </div>
       <MarqueeUI pauseOnHover className="[--duration:60s] [--gap:0px]">

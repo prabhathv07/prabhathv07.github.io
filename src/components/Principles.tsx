@@ -10,21 +10,21 @@ const principles = [
     number: "01",
     title: "Ship what runs.",
     body:
-      "Production over prototype. A model that hits 0.94 in a notebook but drifts in the first week isn't shipped — it's abandoned. I care about the version that survives real data, real users, and real Mondays.",
+      "A good notebook result is only a starting point. I care about clear evaluation, reliable data, monitoring, and simple designs that a team can maintain.",
     tag: "Reliability",
   },
   {
     number: "02",
     title: "Explain the model, not just its score.",
     body:
-      "SHAP values, decision logs, audit trails. Stakeholders don't sign off on ROC-AUC — they sign off on \"why did this customer get flagged.\" Every classifier I ship comes with a plain-English answer to that question.",
+      "SHAP values, decision logs, and audit trails help explain model behavior. Metrics matter, but stakeholders also need a clear answer to why a result changed or why a customer was flagged.",
     tag: "Interpretability",
   },
   {
     number: "03",
     title: "Test the pipeline, not just the notebook.",
     body:
-      "ML fails silently. Wrong join, drifted feature, stale schema — the model still returns a number. 616 automated tests across my projects because catching it at 3am with a paged alert is worse than catching it in CI.",
+      "ML fails silently. Wrong join, drifted feature, stale schema — the model still returns a number. 654 automated tests and data checks across selected projects help catch problems earlier and make changes safer to review.",
     tag: "Rigor",
   },
 ];

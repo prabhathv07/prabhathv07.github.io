@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { skills } from "@/lib/data";
 import { BlurFade } from "@/components/ui/blur-fade";
@@ -17,11 +17,6 @@ export default function Skills() {
   const reduced = useReducedMotion();
   const [active, setActive] = useState<string | null>(null);
   const [hoveredCategory, setHoveredCategory] = useState<number | null>(null);
-
-  const totalItems = useMemo(
-    () => skills.reduce((s, g) => s + g.items.length, 0),
-    []
-  );
 
   return (
     <section
@@ -43,16 +38,16 @@ export default function Skills() {
           <div className="flex items-end justify-between gap-6 mb-14 md:mb-16 flex-wrap">
             <div>
               <div className="text-[11px] font-mono uppercase tracking-[0.2em] text-[color:var(--muted)] mb-4">
-                Technical Stack · {totalItems} tools
+                Skills
               </div>
               <h2 className="font-display font-semibold text-3xl md:text-4xl text-[color:var(--fg)] leading-tight tracking-[-0.02em]">
-                Everything I actually use.
+                Technical stack.
               </h2>
             </div>
             <div className="text-[10px] font-mono uppercase tracking-[0.2em] text-[color:var(--muted)] max-w-sm">
               {active
                 ? `Selected: ${active}`
-                : "Hover a category to isolate · click a tool to lock focus"}
+                : "Tools across professional work, projects, and current skill-building."}
             </div>
           </div>
         </BlurFade>
@@ -169,18 +164,18 @@ export default function Skills() {
               </div>
               <div>
                 <div className="text-2xl font-display font-semibold text-[color:var(--fg)] tracking-[-0.01em]">
-                  {totalItems}
+                  Technical
                 </div>
                 <div className="text-[10px] font-mono uppercase tracking-[0.18em] text-[color:var(--muted)] mt-1">
-                  Tools
+                  Stack
                 </div>
               </div>
               <div>
                 <div className="text-2xl font-display font-semibold text-[color:var(--fg)] tracking-[-0.01em]">
-                  4y
+                  About 4y
                 </div>
                 <div className="text-[10px] font-mono uppercase tracking-[0.18em] text-[color:var(--muted)] mt-1">
-                  In production
+                  Experience
                 </div>
               </div>
             </div>
